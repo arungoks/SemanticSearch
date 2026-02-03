@@ -1,0 +1,3513 @@
+[
+  {
+    "product_id": "A001",
+    "title": "Striped Silk Jacket",
+    "description": "A striped jacket made from high-quality silk. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 121.73,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A001-RED-S",
+        "price": 121.73,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "S",
+          "material": "Silk",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A001-RED-L",
+        "price": 79.75,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "L",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A001-RED-M",
+        "price": 107.27,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "M",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A002",
+    "title": "Patterned Denim Jacket",
+    "description": "A patterned jacket made from high-quality denim. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 140.25,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A002-YEL-L",
+        "price": 140.25,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Denim",
+          "season": "Autumn",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A002-YEL-L",
+        "price": 21.98,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A002-YEL-XL",
+        "price": 144.43,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "XL",
+          "material": "Denim",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A002-YEL-S",
+        "price": 29.0,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "S",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A003",
+    "title": "Striped Silk Shirt",
+    "description": "A striped shirt made from high-quality silk. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 44.19,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A003-NAV-S",
+        "price": 44.19,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "S",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A003-NAV-S",
+        "price": 26.23,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "S",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A004",
+    "title": "Patterned Wool Skirt",
+    "description": "A patterned skirt made from high-quality wool. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 47.43,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A004-YEL-L",
+        "price": 47.43,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A004-YEL-L",
+        "price": 112.19,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Wool",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A004-YEL-S",
+        "price": 65.55,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "S",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A004-YEL-M",
+        "price": 135.95,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "M",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A005",
+    "title": "Checkered Linen Trousers",
+    "description": "A checkered trousers made from high-quality linen. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 42.32,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A005-WHI-S",
+        "price": 42.32,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "S",
+          "material": "Linen",
+          "season": "Winter",
+          "design": "Checkered",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A005-WHI-S",
+        "price": 56.7,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "S",
+          "material": "Linen",
+          "season": "Winter",
+          "design": "Checkered",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A006",
+    "title": "Solid Polyester Jeans",
+    "description": "A solid jeans made from high-quality polyester. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 55.11,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A006-BLA-S",
+        "price": 55.11,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "S",
+          "material": "Polyester",
+          "season": "Spring",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A006-BLA-M",
+        "price": 37.57,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "M",
+          "material": "Polyester",
+          "season": "Spring",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A007",
+    "title": "Patterned Wool Jacket",
+    "description": "A patterned jacket made from high-quality wool. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 39.45,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A007-BEI-S",
+        "price": 39.45,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "S",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A007-BEI-M",
+        "price": 83.5,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Wool",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A007-BEI-M",
+        "price": 22.53,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Patterned",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A008",
+    "title": "Checkered Cotton Jacket",
+    "description": "A checkered jacket made from high-quality cotton. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 54.94,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A008-GRE-L",
+        "price": 54.94,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A008-GRE-S",
+        "price": 131.09,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Checkered",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A008-GRE-S",
+        "price": 42.43,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "S",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Checkered",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A009",
+    "title": "Striped Leather Trousers",
+    "description": "A striped trousers made from high-quality leather. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 119.26,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A009-PIN-S",
+        "price": 119.26,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "S",
+          "material": "Leather",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A009-PIN-M",
+        "price": 106.74,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Leather",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A009-PIN-S",
+        "price": 47.65,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "S",
+          "material": "Leather",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A010",
+    "title": "Patterned Denim Dress",
+    "description": "A patterned dress made from high-quality denim. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 125.88,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A010-GRE-S",
+        "price": 125.88,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Denim",
+          "season": "Autumn",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A010-GRE-M",
+        "price": 64.78,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "M",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A011",
+    "title": "Solid Silk Skirt",
+    "description": "A solid skirt made from high-quality silk. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 146.71,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A011-NAV-L",
+        "price": 146.71,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "L",
+          "material": "Silk",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A011-NAV-S",
+        "price": 90.92,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "S",
+          "material": "Silk",
+          "season": "Spring",
+          "design": "Solid",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A011-NAV-S",
+        "price": 39.93,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "S",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A012",
+    "title": "Patterned Linen Hoodie",
+    "description": "A patterned hoodie made from high-quality linen. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 95.27,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A012-PIN-XL",
+        "price": 95.27,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Linen",
+          "season": "All Season",
+          "design": "Patterned",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A012-PIN-S",
+        "price": 78.55,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "S",
+          "material": "Linen",
+          "season": "All Season",
+          "design": "Patterned",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A012-PIN-M",
+        "price": 141.66,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Linen",
+          "season": "Autumn",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A013",
+    "title": "Solid Denim Blazer",
+    "description": "A solid blazer made from high-quality denim. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 86.44,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A013-BEI-S",
+        "price": 86.44,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "S",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A013-BEI-M",
+        "price": 82.59,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A013-BEI-M",
+        "price": 34.41,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A013-BEI-M",
+        "price": 137.25,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A014",
+    "title": "Striped Wool Shirt",
+    "description": "A striped shirt made from high-quality wool. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 47.67,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A014-RED-M",
+        "price": 47.67,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "M",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A014-RED-S",
+        "price": 126.95,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "S",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A014-RED-S",
+        "price": 125.85,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "S",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A014-RED-XL",
+        "price": 87.48,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "XL",
+          "material": "Wool",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A015",
+    "title": "Solid Denim Blazer",
+    "description": "A solid blazer made from high-quality denim. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 84.35,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A015-PIN-L",
+        "price": 84.35,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A015-PIN-L",
+        "price": 144.14,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A015-PIN-M",
+        "price": 59.27,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A015-PIN-L",
+        "price": 118.14,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A016",
+    "title": "Checkered Polyester Blazer",
+    "description": "A checkered blazer made from high-quality polyester. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 90.23,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A016-NAV-XL",
+        "price": 90.23,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Spring",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A016-NAV-M",
+        "price": 53.75,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Checkered",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A016-NAV-M",
+        "price": 133.17,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Polyester",
+          "season": "Spring",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A017",
+    "title": "Solid Linen Shirt",
+    "description": "A solid shirt made from high-quality linen. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 62.04,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A017-WHI-M",
+        "price": 62.04,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "White",
+          "size": "M",
+          "material": "Linen",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A017-WHI-M",
+        "price": 131.55,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "White",
+          "size": "M",
+          "material": "Linen",
+          "season": "Summer",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A017-WHI-M",
+        "price": 90.12,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "M",
+          "material": "Linen",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A018",
+    "title": "Graphic Leather Trousers",
+    "description": "A graphic trousers made from high-quality leather. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 127.8,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A018-GRE-S",
+        "price": 127.8,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Leather",
+          "season": "All Season",
+          "design": "Graphic",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A018-GRE-L",
+        "price": 52.35,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "L",
+          "material": "Leather",
+          "season": "All Season",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A019",
+    "title": "Solid Cotton Shirt",
+    "description": "A solid shirt made from high-quality cotton. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 94.26,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A019-RED-L",
+        "price": 94.26,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "L",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A019-RED-M",
+        "price": 42.34,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A019-RED-S",
+        "price": 52.36,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A020",
+    "title": "Striped Wool Blazer",
+    "description": "A striped blazer made from high-quality wool. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 46.25,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A020-PIN-L",
+        "price": 46.25,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Wool",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A020-PIN-M",
+        "price": 129.61,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A020-PIN-XL",
+        "price": 71.48,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Wool",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A021",
+    "title": "Checkered Denim Trousers",
+    "description": "A checkered trousers made from high-quality denim. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 37.88,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A021-PIN-XL",
+        "price": 37.88,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A021-PIN-M",
+        "price": 81.27,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Checkered",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A022",
+    "title": "Patterned Polyester Hoodie",
+    "description": "A patterned hoodie made from high-quality polyester. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 131.18,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A022-BLU-L",
+        "price": 131.18,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "L",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A022-BLU-XL",
+        "price": 88.68,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A022-BLU-M",
+        "price": 80.0,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "M",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A022-BLU-XL",
+        "price": 128.72,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "All Season",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A023",
+    "title": "Solid Polyester Jeans",
+    "description": "A solid jeans made from high-quality polyester. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 105.89,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A023-PIN-XL",
+        "price": 105.89,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Summer",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A023-PIN-L",
+        "price": 64.3,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Polyester",
+          "season": "Summer",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A023-PIN-L",
+        "price": 121.76,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A023-PIN-L",
+        "price": 92.03,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A024",
+    "title": "Graphic Cotton Jeans",
+    "description": "A graphic jeans made from high-quality cotton. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 49.5,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A024-YEL-XL",
+        "price": 49.5,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A024-YEL-S",
+        "price": 131.17,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Spring",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A025",
+    "title": "Checkered Silk Blazer",
+    "description": "A checkered blazer made from high-quality silk. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 148.58,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A025-BLU-S",
+        "price": 148.58,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "S",
+          "material": "Silk",
+          "season": "Spring",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A025-BLU-XL",
+        "price": 48.61,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "XL",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A025-BLU-S",
+        "price": 81.68,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Blue",
+          "size": "S",
+          "material": "Silk",
+          "season": "Spring",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A026",
+    "title": "Striped Silk Skirt",
+    "description": "A striped skirt made from high-quality silk. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 123.35,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A026-NAV-M",
+        "price": 123.35,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A026-NAV-XL",
+        "price": 131.02,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "XL",
+          "material": "Silk",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A027",
+    "title": "Striped Denim Shirt",
+    "description": "A striped shirt made from high-quality denim. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 81.05,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A027-BLA-XL",
+        "price": 81.05,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "XL",
+          "material": "Denim",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A027-BLA-M",
+        "price": 142.08,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "M",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A028",
+    "title": "Graphic Cotton Shirt",
+    "description": "A graphic shirt made from high-quality cotton. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 108.25,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A028-PIN-M",
+        "price": 108.25,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Spring",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A028-PIN-L",
+        "price": 79.19,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Winter",
+          "design": "Graphic",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A028-PIN-M",
+        "price": 145.85,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A028-PIN-M",
+        "price": 65.37,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Graphic",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A029",
+    "title": "Patterned Denim Jacket",
+    "description": "A patterned jacket made from high-quality denim. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 72.3,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A029-BLA-S",
+        "price": 72.3,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "S",
+          "material": "Denim",
+          "season": "Autumn",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A029-BLA-L",
+        "price": 147.52,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "L",
+          "material": "Denim",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A029-BLA-S",
+        "price": 39.58,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "S",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A030",
+    "title": "Solid Cotton Jacket",
+    "description": "A solid jacket made from high-quality cotton. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 85.82,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A030-GRE-L",
+        "price": 85.82,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A030-GRE-XL",
+        "price": 118.49,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A030-GRE-XL",
+        "price": 42.91,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A030-GRE-XL",
+        "price": 138.42,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A031",
+    "title": "Checkered Polyester Blazer",
+    "description": "A checkered blazer made from high-quality polyester. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 47.56,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A031-PIN-L",
+        "price": 47.56,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Polyester",
+          "season": "Summer",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A031-PIN-XL",
+        "price": 49.72,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A031-PIN-XL",
+        "price": 71.84,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Summer",
+          "design": "Checkered",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A032",
+    "title": "Patterned Denim Jeans",
+    "description": "A patterned jeans made from high-quality denim. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 97.42,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A032-WHI-M",
+        "price": 97.42,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "M",
+          "material": "Denim",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A032-WHI-S",
+        "price": 116.21,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "White",
+          "size": "S",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A033",
+    "title": "Graphic Cotton Jeans",
+    "description": "A graphic jeans made from high-quality cotton. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 34.58,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A033-GRE-M",
+        "price": 34.58,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Graphic",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A033-GRE-S",
+        "price": 87.38,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Spring",
+          "design": "Graphic",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A033-GRE-XL",
+        "price": 37.7,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Graphic",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A034",
+    "title": "Checkered Leather Jacket",
+    "description": "A checkered jacket made from high-quality leather. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 128.28,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A034-GRE-L",
+        "price": 128.28,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "L",
+          "material": "Leather",
+          "season": "Autumn",
+          "design": "Checkered",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A034-GRE-M",
+        "price": 97.0,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "M",
+          "material": "Leather",
+          "season": "Autumn",
+          "design": "Checkered",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A035",
+    "title": "Striped Polyester Jeans",
+    "description": "A striped jeans made from high-quality polyester. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 38.39,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A035-WHI-XL",
+        "price": 38.39,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A035-WHI-XL",
+        "price": 146.39,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "White",
+          "size": "XL",
+          "material": "Polyester",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A035-WHI-M",
+        "price": 83.1,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "White",
+          "size": "M",
+          "material": "Polyester",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A035-WHI-S",
+        "price": 74.95,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "White",
+          "size": "S",
+          "material": "Polyester",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A036",
+    "title": "Striped Leather Trousers",
+    "description": "A striped trousers made from high-quality leather. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 56.59,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A036-YEL-L",
+        "price": 56.59,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Leather",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A036-YEL-L",
+        "price": 21.04,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "L",
+          "material": "Leather",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A037",
+    "title": "Striped Cotton Hoodie",
+    "description": "A striped hoodie made from high-quality cotton. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 56.8,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A037-GRE-S",
+        "price": 56.8,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A037-GRE-XL",
+        "price": 73.43,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A038",
+    "title": "Solid Linen Trousers",
+    "description": "A solid trousers made from high-quality linen. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 58.61,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A038-YEL-M",
+        "price": 58.61,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "M",
+          "material": "Linen",
+          "season": "Spring",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A038-YEL-S",
+        "price": 149.41,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Yellow",
+          "size": "S",
+          "material": "Linen",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A039",
+    "title": "Striped Wool Hoodie",
+    "description": "A striped hoodie made from high-quality wool. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 34.12,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A039-GRE-S",
+        "price": 34.12,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "S",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A039-GRE-M",
+        "price": 39.46,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Grey",
+          "size": "M",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A040",
+    "title": "Striped Wool Shirt",
+    "description": "A striped shirt made from high-quality wool. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 50.26,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A040-GRE-M",
+        "price": 50.26,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "M",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A040-GRE-L",
+        "price": 113.14,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "L",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A040-GRE-XL",
+        "price": 61.75,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A040-GRE-S",
+        "price": 97.04,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Wool",
+          "season": "Autumn",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A041",
+    "title": "Patterned Wool Skirt",
+    "description": "A patterned skirt made from high-quality wool. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 148.2,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A041-NAV-L",
+        "price": 148.2,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "L",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A041-NAV-L",
+        "price": 124.54,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "L",
+          "material": "Wool",
+          "season": "Summer",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A041-NAV-XL",
+        "price": 70.23,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "XL",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A041-NAV-M",
+        "price": 41.42,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Patterned",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A042",
+    "title": "Solid Cotton Shirt",
+    "description": "A solid shirt made from high-quality cotton. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 26.63,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A042-BLA-L",
+        "price": 26.63,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Solid",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A042-BLA-XL",
+        "price": 73.74,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "XL",
+          "material": "Cotton",
+          "season": "Summer",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A042-BLA-S",
+        "price": 143.05,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "S",
+          "material": "Cotton",
+          "season": "All Season",
+          "design": "Solid",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A043",
+    "title": "Graphic Leather Shirt",
+    "description": "A graphic shirt made from high-quality leather. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 109.39,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A043-PIN-XL",
+        "price": 109.39,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "XL",
+          "material": "Leather",
+          "season": "Autumn",
+          "design": "Graphic",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A043-PIN-L",
+        "price": 96.72,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Pink",
+          "size": "L",
+          "material": "Leather",
+          "season": "Winter",
+          "design": "Graphic",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A044",
+    "title": "Graphic Cotton Jeans",
+    "description": "A graphic jeans made from high-quality cotton. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 119.32,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A044-BEI-M",
+        "price": 119.32,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Spring",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A044-BEI-L",
+        "price": 57.53,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Graphic",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A044-BEI-S",
+        "price": 53.81,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "S",
+          "material": "Cotton",
+          "season": "Winter",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A044-BEI-M",
+        "price": 118.18,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "M",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Graphic",
+          "fit": "Slim Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A045",
+    "title": "Solid Cotton Dress",
+    "description": "A solid dress made from high-quality cotton. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 49.64,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A045-RED-L",
+        "price": 49.64,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Winter",
+          "design": "Solid",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A045-RED-L",
+        "price": 92.28,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Red",
+          "size": "L",
+          "material": "Cotton",
+          "season": "Autumn",
+          "design": "Solid",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A046",
+    "title": "Graphic Silk Hoodie",
+    "description": "A graphic hoodie made from high-quality silk. Perfect for Women.",
+    "category": "Apparel",
+    "subcategory": "Women",
+    "base_price": 46.11,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A046-NAV-M",
+        "price": 46.11,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Silk",
+          "season": "Spring",
+          "design": "Graphic",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A046-NAV-XL",
+        "price": 145.25,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "XL",
+          "material": "Silk",
+          "season": "Autumn",
+          "design": "Graphic",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A046-NAV-M",
+        "price": 69.74,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "M",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Graphic",
+          "fit": "Regular Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A046-NAV-L",
+        "price": 92.94,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Navy",
+          "size": "L",
+          "material": "Silk",
+          "season": "Winter",
+          "design": "Graphic",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A047",
+    "title": "Striped Silk Shirt",
+    "description": "A striped shirt made from high-quality silk. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 48.72,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A047-BLA-L",
+        "price": 48.72,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "L",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A047-BLA-L",
+        "price": 30.11,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "L",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A047-BLA-S",
+        "price": 53.87,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "S",
+          "material": "Silk",
+          "season": "Summer",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      },
+      {
+        "sku_id": "SKU-A047-BLA-XL",
+        "price": 145.51,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Black",
+          "size": "XL",
+          "material": "Silk",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A048",
+    "title": "Checkered Leather Trousers",
+    "description": "A checkered trousers made from high-quality leather. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 43.55,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A048-BEI-L",
+        "price": 43.55,
+        "stock_status": "out_of_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "L",
+          "material": "Leather",
+          "season": "All Season",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A048-BEI-XL",
+        "price": 148.64,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "XL",
+          "material": "Leather",
+          "season": "Autumn",
+          "design": "Checkered",
+          "fit": "Relaxed Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A049",
+    "title": "Striped Wool Jeans",
+    "description": "A striped jeans made from high-quality wool. Perfect for Men.",
+    "category": "Apparel",
+    "subcategory": "Men",
+    "base_price": 50.23,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A049-BEI-XL",
+        "price": 50.23,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "XL",
+          "material": "Wool",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A049-BEI-XL",
+        "price": 56.91,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Beige",
+          "size": "XL",
+          "material": "Wool",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Regular Fit"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "A050",
+    "title": "Striped Denim Skirt",
+    "description": "A striped skirt made from high-quality denim. Perfect for Kids.",
+    "category": "Apparel",
+    "subcategory": "Kids",
+    "base_price": 93.85,
+    "sku_list": [
+      {
+        "sku_id": "SKU-A050-GRE-XL",
+        "price": 93.85,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "XL",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A050-GRE-S",
+        "price": 85.51,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Denim",
+          "season": "Spring",
+          "design": "Striped",
+          "fit": "Slim Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A050-GRE-S",
+        "price": 94.07,
+        "stock_status": "low_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "S",
+          "material": "Denim",
+          "season": "All Season",
+          "design": "Striped",
+          "fit": "Relaxed Fit"
+        }
+      },
+      {
+        "sku_id": "SKU-A050-GRE-L",
+        "price": 119.58,
+        "stock_status": "in_stock",
+        "attributes": {
+          "color": "Green",
+          "size": "L",
+          "material": "Denim",
+          "season": "Winter",
+          "design": "Striped",
+          "fit": "Oversized"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T001",
+    "title": "Speedy Action Figure Set",
+    "description": "An engaging action figure designed for Boys. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 41.68,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T001-ACT-655",
+        "price": 41.68,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Action Figure",
+          "educational": true,
+          "material": "Metal",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T002",
+    "title": "Super Doll Set",
+    "description": "An engaging doll designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 53.92,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T002-DOL-275",
+        "price": 53.92,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Doll",
+          "educational": false,
+          "material": "Soft Fabric",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T003",
+    "title": "Learning Doll Set",
+    "description": "An engaging doll designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 60.3,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T003-DOL-292",
+        "price": 60.3,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Doll",
+          "educational": false,
+          "material": "Metal",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T004",
+    "title": "Super Outdoor Set",
+    "description": "An engaging outdoor designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 16.42,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T004-OUT-481",
+        "price": 16.42,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Outdoor",
+          "educational": false,
+          "material": "Plastic",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T005",
+    "title": "Interactive Puzzle Set",
+    "description": "An engaging puzzle designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 21.86,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T005-PUZ-493",
+        "price": 21.86,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Beige"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T006",
+    "title": "Ultimate Educational Set",
+    "description": "An engaging educational designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 41.12,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T006-EDU-895",
+        "price": 41.12,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Wood",
+          "color": "White"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T007",
+    "title": "Ultimate Action Figure Set",
+    "description": "An engaging action figure designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 75.85,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T007-ACT-211",
+        "price": 75.85,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Action Figure",
+          "educational": false,
+          "material": "Metal",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T008",
+    "title": "Fun Electronic Set",
+    "description": "An engaging electronic designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 24.89,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T008-ELE-598",
+        "price": 24.89,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Electronic",
+          "educational": false,
+          "material": "Metal",
+          "color": "Red"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T009",
+    "title": "Ultimate Action Figure Set",
+    "description": "An engaging action figure designed for Boys. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 17.08,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T009-ACT-754",
+        "price": 17.08,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Action Figure",
+          "educational": true,
+          "material": "Wood",
+          "color": "White"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T010",
+    "title": "Ultimate Educational Set",
+    "description": "An engaging educational designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 37.69,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T010-EDU-571",
+        "price": 37.69,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Wood",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T011",
+    "title": "Speedy Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 36.41,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T011-CON-598",
+        "price": 36.41,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T012",
+    "title": "Creative Action Figure Set",
+    "description": "An engaging action figure designed for Boys. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 22.93,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T012-ACT-509",
+        "price": 22.93,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Action Figure",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T013",
+    "title": "Speedy Puzzle Set",
+    "description": "An engaging puzzle designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 54.01,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T013-PUZ-548",
+        "price": 54.01,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Metal",
+          "color": "White"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T014",
+    "title": "Learning Construction Set",
+    "description": "An engaging construction designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 13.36,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T014-CON-282",
+        "price": 13.36,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T015",
+    "title": "Ultimate Educational Set",
+    "description": "An engaging educational designed for Boys. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 52.43,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T015-EDU-824",
+        "price": 52.43,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T016",
+    "title": "Interactive Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 52.37,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T016-CON-451",
+        "price": 52.37,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Wood",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T017",
+    "title": "Creative Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 76.04,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T017-CON-456",
+        "price": 76.04,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T018",
+    "title": "Interactive Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 76.72,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T018-CON-478",
+        "price": 76.72,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T019",
+    "title": "Speedy Doll Set",
+    "description": "An engaging doll designed for Girls. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 65.81,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T019-DOL-684",
+        "price": 65.81,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Doll",
+          "educational": false,
+          "material": "Soft Fabric",
+          "color": "Red"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T020",
+    "title": "Interactive Construction Set",
+    "description": "An engaging construction designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 23.99,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T020-CON-893",
+        "price": 23.99,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Metal",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T021",
+    "title": "Speedy Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 27.72,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T021-CON-775",
+        "price": 27.72,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Metal",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T022",
+    "title": "Creative Doll Set",
+    "description": "An engaging doll designed for Boys. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 66.71,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T022-DOL-750",
+        "price": 66.71,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Doll",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Grey"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T023",
+    "title": "Super Educational Set",
+    "description": "An engaging educational designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 68.37,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T023-EDU-930",
+        "price": 68.37,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Metal",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T024",
+    "title": "Super Board Game Set",
+    "description": "An engaging board game designed for Girls. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 32.38,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T024-BOA-610",
+        "price": 32.38,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Board Game",
+          "educational": true,
+          "material": "Plastic",
+          "color": "White"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T025",
+    "title": "Super Outdoor Set",
+    "description": "An engaging outdoor designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 43.47,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T025-OUT-841",
+        "price": 43.47,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Outdoor",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T026",
+    "title": "Creative Electronic Set",
+    "description": "An engaging electronic designed for Girls. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 72.45,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T026-ELE-634",
+        "price": 72.45,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Electronic",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Green"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T027",
+    "title": "Speedy Educational Set",
+    "description": "An engaging educational designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 35.7,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T027-EDU-636",
+        "price": 35.7,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Metal",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T028",
+    "title": "Speedy Puzzle Set",
+    "description": "An engaging puzzle designed for Boys. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 63.7,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T028-PUZ-673",
+        "price": 63.7,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Metal",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T029",
+    "title": "Interactive Educational Set",
+    "description": "An engaging educational designed for Girls. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 41.31,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T029-EDU-433",
+        "price": 41.31,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T030",
+    "title": "Interactive Outdoor Set",
+    "description": "An engaging outdoor designed for Girls. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 14.03,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T030-OUT-454",
+        "price": 14.03,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Outdoor",
+          "educational": false,
+          "material": "Metal",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T031",
+    "title": "Creative Puzzle Set",
+    "description": "An engaging puzzle designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 57.8,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T031-PUZ-729",
+        "price": 57.8,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Wood",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T032",
+    "title": "Interactive Board Game Set",
+    "description": "An engaging board game designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 13.76,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T032-BOA-206",
+        "price": 13.76,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Board Game",
+          "educational": false,
+          "material": "Plastic",
+          "color": "Red"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T033",
+    "title": "Super Puzzle Set",
+    "description": "An engaging puzzle designed for Girls. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 58.7,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T033-PUZ-659",
+        "price": 58.7,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Wood",
+          "color": "Green"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T034",
+    "title": "Creative Doll Set",
+    "description": "An engaging doll designed for Girls. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 61.66,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T034-DOL-155",
+        "price": 61.66,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Doll",
+          "educational": true,
+          "material": "Metal",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T035",
+    "title": "Ultimate Educational Set",
+    "description": "An engaging educational designed for Boys. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 66.06,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T035-EDU-169",
+        "price": 66.06,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Wood",
+          "color": "White"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T036",
+    "title": "Learning Construction Set",
+    "description": "An engaging construction designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 34.24,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T036-CON-976",
+        "price": 34.24,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Grey"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T037",
+    "title": "Creative Educational Set",
+    "description": "An engaging educational designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 62.55,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T037-EDU-171",
+        "price": 62.55,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Educational",
+          "educational": true,
+          "material": "Wood",
+          "color": "Grey"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T038",
+    "title": "Speedy Construction Set",
+    "description": "An engaging construction designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 53.88,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T038-CON-723",
+        "price": 53.88,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Plastic",
+          "color": "Grey"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T039",
+    "title": "Super Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 55.36,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T039-CON-516",
+        "price": 55.36,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Wood",
+          "color": "Green"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T040",
+    "title": "Fun Construction Set",
+    "description": "An engaging construction designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 61.92,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T040-CON-616",
+        "price": 61.92,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Construction",
+          "educational": true,
+          "material": "Metal",
+          "color": "Beige"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T041",
+    "title": "Super Doll Set",
+    "description": "An engaging doll designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 24.31,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T041-DOL-360",
+        "price": 24.31,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Doll",
+          "educational": false,
+          "material": "Soft Fabric",
+          "color": "Beige"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T042",
+    "title": "Fun Puzzle Set",
+    "description": "An engaging puzzle designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 13.26,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T042-PUZ-869",
+        "price": 13.26,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Green"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T043",
+    "title": "Fun Puzzle Set",
+    "description": "An engaging puzzle designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 61.69,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T043-PUZ-848",
+        "price": 61.69,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T044",
+    "title": "Creative Electronic Set",
+    "description": "An engaging electronic designed for Boys. Great for Toddler (1-3) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 51.62,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T044-ELE-760",
+        "price": 51.62,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Toddler (1-3)",
+          "type": "Electronic",
+          "educational": false,
+          "material": "Metal",
+          "color": "Pink"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T045",
+    "title": "Ultimate Action Figure Set",
+    "description": "An engaging action figure designed for Boys. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 18.44,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T045-ACT-276",
+        "price": 18.44,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Action Figure",
+          "educational": true,
+          "material": "Metal",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T046",
+    "title": "Speedy Board Game Set",
+    "description": "An engaging board game designed for Boys. Great for Pre-Teen (8-12) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 23.89,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T046-BOA-945",
+        "price": 23.89,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Pre-Teen (8-12)",
+          "type": "Board Game",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T047",
+    "title": "Super Action Figure Set",
+    "description": "An engaging action figure designed for Girls. Great for Kids (5-8) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 60.25,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T047-ACT-663",
+        "price": 60.25,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Kids (5-8)",
+          "type": "Action Figure",
+          "educational": false,
+          "material": "Metal",
+          "color": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T048",
+    "title": "Interactive Board Game Set",
+    "description": "An engaging board game designed for Boys. Great for Teen (13+) children.",
+    "category": "Toys",
+    "subcategory": "Boys",
+    "base_price": 19.58,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T048-BOA-741",
+        "price": 19.58,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Teen (13+)",
+          "type": "Board Game",
+          "educational": true,
+          "material": "Metal",
+          "color": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T049",
+    "title": "Learning Puzzle Set",
+    "description": "An engaging puzzle designed for Girls. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 65.06,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T049-PUZ-224",
+        "price": 65.06,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Puzzle",
+          "educational": true,
+          "material": "Soft Fabric",
+          "color": "Black"
+        }
+      }
+    ]
+  },
+  {
+    "product_id": "T050",
+    "title": "Learning Electronic Set",
+    "description": "An engaging electronic designed for Girls. Great for Preschool (3-5) children.",
+    "category": "Toys",
+    "subcategory": "Girls",
+    "base_price": 71.32,
+    "sku_list": [
+      {
+        "sku_id": "SKU-T050-ELE-654",
+        "price": 71.32,
+        "stock_status": "in_stock",
+        "attributes": {
+          "age_group": "Preschool (3-5)",
+          "type": "Electronic",
+          "educational": false,
+          "material": "Plastic",
+          "color": "Pink"
+        }
+      }
+    ]
+  }
+]
